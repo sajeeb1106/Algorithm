@@ -32,7 +32,6 @@ void merge(int arr[], int low, int mid, int high)
         arr[i] = temp[k];
     }
 }
-
 void mergesort(int arr[], int low, int high) 
 {
     if (low < high) 
@@ -43,13 +42,11 @@ void mergesort(int arr[], int low, int high)
         mergesort(arr, mid + 1, high);
         merge(arr, low, mid, high);
     }
-
 }
 
 int main() 
 {
     int i, size;
-
     printf("Enter the number of elements: ");
     scanf("%d", &size);
 
@@ -59,7 +56,6 @@ int main()
         printf("Enter element %d: ", i + 1);
         scanf("%d", &arr[i]);
     }
-
     mergesort(arr, 0, size - 1);
 
     printf("Sorted array: ");
